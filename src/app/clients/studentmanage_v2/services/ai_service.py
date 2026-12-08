@@ -32,7 +32,7 @@ class StudentAIService:
     """学生管理 AI 服务"""
 
     def __init__(self):
-        #self.client = local_client
+        # self.client = local_client
         self.client = Client() if USE_LOCAL_SLM else None
         self.model = LOCAL_MODEL
         # 加：DeepSeek 兜底客户端
